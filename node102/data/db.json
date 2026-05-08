@@ -1,0 +1,40 @@
+{
+  "users": [
+    {
+      "id": "admin",
+      "username": "NotexXR24",
+      "displayName": "Tonkub",
+      "role": "admin",
+      "passwordHash": "pbkdf2$120000$bce58d3a24be1ff1af04ce8a4e96b82e$ac4197b805917fb14ee33fe079524bce93f28c9d450857ea8fa243e980a1f54e",
+      "createdAt": "2026-05-07T11:51:47.829Z"
+    },
+    {
+      "id": "af82d4c4-c502-4e23-96b9-62da8f236398",
+      "username": "tonkub",
+      "displayName": "TonmaiV2",
+      "role": "user",
+      "passwordHash": "c90d2f169912e2f3eec993965890f364ae0aaa7b00b134bebe9fac5c99dd07ed",
+      "createdAt": "2026-05-07T12:02:28.436Z"
+    }
+  ],
+  "messages": [
+    {
+      "id": "9d824831-bcf3-46a7-aca3-44521a501a9d",
+      "from": "af82d4c4-c502-4e23-96b9-62da8f236398",
+      "to": "admin",
+      "groupId": null,
+      "text": "สวัสดีพวก",
+      "createdAt": "2026-05-07T12:05:23.487Z"
+    },
+    {
+      "id": "235f2e58-7099-46b6-a23c-c8d712e885ad",
+      "from": "admin",
+      "to": "af82d4c4-c502-4e23-96b9-62da8f236398",
+      "groupId": null,
+      "text": "เป็นไงบ้าง",
+      "createdAt": "2026-05-07T12:06:26.944Z"
+    }
+  ],
+  "groups": [],
+  "groupMembers": []
+}
